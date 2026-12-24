@@ -1,6 +1,6 @@
 # AI lead routing
 
-[n8n portfolio](https://github.com/kertomaj) · Technical case study · 19 nodes
+[n8n portfolio](https://github.com/kertomaj) · 19 nodes
 
 A sales rep needs to know which form submissions deserve a call today. This workflow reads the prospect’s comment and routes the lead by buying intent.
 
